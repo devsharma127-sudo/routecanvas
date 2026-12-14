@@ -22,6 +22,7 @@ All route times, distances, costs, season details, ticket fares, and itinerary s
 
 - `index.html` — webpage content and layout.
 - `styles.css` — colors, illustration, chart, and responsive styles.
+- `sample-locations.json` — invented starter data for four destinations that could inform a future planner.
 
 ## View locally
 

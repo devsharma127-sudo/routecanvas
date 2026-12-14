@@ -1,0 +1,70 @@
+{
+  "notice": "All entries are invented examples for a student prototype. They are not verified travel information.",
+  "fare_months": ["JAN", "MAR", "MAY", "JUL", "SEP", "NOV"],
+  "locations": [
+    {
+      "name": "Manali",
+      "region": "Himachal Pradesh",
+      "sample_visit_window": "May–June",
+      "sample_daytime_range": "15–25°C",
+      "trip_themes": ["mountain views", "scenic drives", "local food", "slow mornings"],
+      "sample_daily_cost_per_person_inr": {
+        "stay": 900,
+        "food": 600,
+        "local_travel_and_activities": 800
+      },
+      "sample_return_fares_from_delhi_inr": {
+        "train": [3600, 3500, 3900, 4300, 4700, 3800],
+        "flight": [5500, 5000, 6400, 7200, 5600, 5100]
+      }
+    },
+    {
+      "name": "Jaipur",
+      "region": "Rajasthan",
+      "sample_visit_window": "October–March",
+      "sample_daytime_range": "18–29°C",
+      "trip_themes": ["forts", "old city walks", "local markets", "heritage"],
+      "sample_daily_cost_per_person_inr": {
+        "stay": 750,
+        "food": 550,
+        "local_travel_and_activities": 700
+      },
+      "sample_return_fares_from_delhi_inr": {
+        "train": [2200, 2400, 2800, 2900, 2400, 2600],
+        "flight": [4100, 4400, 5800, 6100, 4700, 5200]
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "region": "Uttarakhand",
+      "sample_visit_window": "October–April",
+      "sample_daytime_range": "18–28°C",
+      "trip_themes": ["riverside walks", "outdoor days", "quiet breaks", "local cafes"],
+      "sample_daily_cost_per_person_inr": {
+        "stay": 700,
+        "food": 500,
+        "local_travel_and_activities": 650
+      },
+      "sample_return_fares_from_delhi_inr": {
+        "train": [2300, 2500, 2700, 3100, 2500, 2400],
+        "flight": [4600, 4800, 5600, 6800, 4900, 4500]
+      }
+    },
+    {
+      "name": "Udaipur",
+      "region": "Rajasthan",
+      "sample_visit_window": "October–February",
+      "sample_daytime_range": "16–27°C",
+      "trip_themes": ["lakeside stops", "historic centre", "slow evenings", "architecture"],
+      "sample_daily_cost_per_person_inr": {
+        "stay": 800,
+        "food": 600,
+        "local_travel_and_activities": 750
+      },
+      "sample_return_fares_from_delhi_inr": {
+        "train": [2700, 2900, 3400, 3900, 3000, 3100],
+        "flight": [4800, 5300, 6700, 7400, 5500, 6000]
+      }
+    }
+  ]
+}
