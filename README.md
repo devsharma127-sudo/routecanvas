@@ -7,6 +7,8 @@ The page is made with HTML and CSS only. It has no JavaScript, server, or extern
 ## What's on the page
 
 - Three illustrative driving preferences for a Delhi–Manali example.
+- An AI-planner concept that asks for destination, dates, trip length, travellers, budget, and preferences, then shows a fixed example itinerary.
+- A small saved sample set for Manali, Jaipur, Rishikesh, and Udaipur.
 - A sample 3-day budget for two travellers.
 - A short example seasonal note for Manali.
 - A chart of invented train and flight fare values across six months.
@@ -14,7 +16,7 @@ The page is made with HTML and CSS only. It has no JavaScript, server, or extern
 
 ## Data note
 
-All route times, distances, costs, season details, and ticket fares are made-up sample values for a student concept. They are not live navigation, forecasts, historical fare records, or booking estimates.
+All route times, distances, costs, season details, ticket fares, and itinerary suggestions are made-up sample values for a student concept. The planner content is fixed and does not generate a new itinerary from entered values or connect to an AI service. Nothing on the page is live navigation, a forecast, a historical fare record, or a booking estimate.
 
 ## Project files
 
